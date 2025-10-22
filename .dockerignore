@@ -1,0 +1,25 @@
+# Git/IDE
+.git
+.gitignore
+.dockerignore
+.vscode
+.idea
+
+# Python junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Local env
+.venv/
+env/
+venv/
+*.log
+
+# Not needed in image
+static/results/
+scripts/menu_build.py
+README.md
+info.md

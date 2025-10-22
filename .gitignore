@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.build/
+
+# Venv
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS / misc
+.DS_Store
+Thumbs.db
+
+# Data / outputs
+static/results/
+
+# Secrets & local config
+.env
+*.xlsx
+*.pt
+info.md

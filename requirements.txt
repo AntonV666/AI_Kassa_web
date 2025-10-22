@@ -1,0 +1,21 @@
+# --- Core backend ---
+fastapi==0.115.4
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12
+Jinja2==3.1.4
+python-dotenv==1.0.1
+python-jose==3.3.0
+
+# --- Data processing ---
+pandas==2.2.3
+openpyxl==3.1.5
+
+# --- Computer vision ---
+opencv-python==4.10.0.84
+torch>=2.3
+torchvision>=0.18
+# Последняя стабильная версия с поддержкой YOLOv11 и C3k2
+ultralytics>=8.3.40
+
+# --- Optional utilities ---
+rich>=13.7.1

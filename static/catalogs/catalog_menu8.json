@@ -1,0 +1,810 @@
+{
+  "by_class_id": {
+    "0": {
+      "yolo_name": "holodnye_zakuski_kapustnyy",
+      "name": "Капустный",
+      "category": "Холодные закуски",
+      "unit": "1 порция",
+      "price_rub": 28.0
+    },
+    "1": {
+      "yolo_name": "holodnye_zakuski_tsesar_salat",
+      "name": "Цезарь салат",
+      "category": "Холодные закуски",
+      "unit": "1 порция",
+      "price_rub": 99.0
+    },
+    "2": {
+      "yolo_name": "holodnye_zakuski_assorti_klassicheskoe",
+      "name": "Ассорти классическое",
+      "category": "Холодные закуски",
+      "unit": "1 порция",
+      "price_rub": 36.0
+    },
+    "3": {
+      "yolo_name": "holodnye_zakuski_grecheskiy",
+      "name": "Греческий",
+      "category": "Холодные закуски",
+      "unit": "1 порция",
+      "price_rub": 99.0
+    },
+    "4": {
+      "yolo_name": "holodnye_zakuski_svekla_s_solenym_ogurchikom",
+      "name": "Свекла с соленым огурчиком",
+      "category": "Холодные закуски",
+      "unit": "1 порция",
+      "price_rub": 31.0
+    },
+    "5": {
+      "yolo_name": "holodnye_zakuski_salat_s_indeykoy_i_orehovym_sousom",
+      "name": "Салат с индейкой и ореховым соусом",
+      "category": "Холодные закуски",
+      "unit": "1 порция",
+      "price_rub": 94.0
+    },
+    "6": {
+      "yolo_name": "holodnye_zakuski_sochnyy_salat",
+      "name": "Сочный салат",
+      "category": "Холодные закуски",
+      "unit": "1 порция",
+      "price_rub": 62.0
+    },
+    "7": {
+      "yolo_name": "holodnye_zakuski_kvashennaya_kapusta_s_klyukvoy",
+      "name": "Квашенная капуста с клюквой",
+      "category": "Холодные закуски",
+      "unit": "1 порция",
+      "price_rub": 31.0
+    },
+    "8": {
+      "yolo_name": "holodnye_zakuski_morskaya_kapusta_s_fasolyu",
+      "name": "Морская капуста с фасолью",
+      "category": "Холодные закуски",
+      "unit": "1 порция",
+      "price_rub": 41.0
+    },
+    "9": {
+      "yolo_name": "holodnye_zakuski_poke_s_solenoy_gorbushey",
+      "name": "Поке с соленой  горбушей",
+      "category": "Холодные закуски",
+      "unit": "1 порция",
+      "price_rub": 178.0
+    },
+    "10": {
+      "yolo_name": "garniry_makarony",
+      "name": "Макароны",
+      "category": "Гарниры",
+      "unit": "1 порция",
+      "price_rub": 22.0
+    },
+    "11": {
+      "yolo_name": "garniry_grechka",
+      "name": "Гречка",
+      "category": "Гарниры",
+      "unit": "1 порция",
+      "price_rub": 33.0
+    },
+    "12": {
+      "yolo_name": "garniry_kartofel_zapechenyy",
+      "name": "Картофель запеченый",
+      "category": "Гарниры",
+      "unit": "1 порция",
+      "price_rub": 78.0
+    },
+    "13": {
+      "yolo_name": "garniry_pyure_kartofelnoe",
+      "name": "Пюре картофельное",
+      "category": "Гарниры",
+      "unit": "1 порция",
+      "price_rub": 68.0
+    },
+    "14": {
+      "yolo_name": "garniry_kapusta_tushenaya",
+      "name": "Капуста тушеная",
+      "category": "Гарниры",
+      "unit": "1 порция",
+      "price_rub": 68.0
+    },
+    "15": {
+      "yolo_name": "garniry_buryy_ris_po_turetski",
+      "name": "Бурый рис по-турецки",
+      "category": "Гарниры",
+      "unit": "1 порция",
+      "price_rub": 54.0
+    },
+    "16": {
+      "yolo_name": "garniry_chechevichnoe_karri",
+      "name": "Чечевичное карри",
+      "category": "Гарниры",
+      "unit": "1 порция",
+      "price_rub": 73.0
+    },
+    "17": {
+      "yolo_name": "garniry_kabachki_s_chesnokom",
+      "name": "Кабачки с чесноком",
+      "category": "Гарниры",
+      "unit": "1 порция",
+      "price_rub": 73.0
+    },
+    "18": {
+      "yolo_name": "garniry_griby_zharenyey",
+      "name": "Грибы жареные",
+      "category": "Гарниры",
+      "unit": "1 порция",
+      "price_rub": 61.0
+    },
+    "19": {
+      "yolo_name": "zavtrak_fasol_s_buzheninoy_v_slivkah",
+      "name": "Фасоль с бужениной в сливках",
+      "category": "Блюда Завтрака",
+      "unit": "1 порция",
+      "price_rub": 62.0
+    },
+    "20": {
+      "yolo_name": "zavtrak_brusketta_s_krabovymi_palochkami",
+      "name": "Брускетта с крабовыми палочками",
+      "category": "Блюда Завтрака",
+      "unit": "1 порция",
+      "price_rub": 58.0
+    },
+    "21": {
+      "yolo_name": "zavtrak_belkovaya_zapekanka_elena",
+      "name": "Белковая запеканка Елена",
+      "category": "Блюда Завтрака",
+      "unit": "1 порция",
+      "price_rub": 125.0
+    },
+    "22": {
+      "yolo_name": "zavtrak_yaichnitsa_glazunyay",
+      "name": "Яичница-глазунья",
+      "category": "Блюда Завтрака",
+      "unit": "1 порция",
+      "price_rub": 28.0
+    },
+    "23": {
+      "yolo_name": "zavtrak_yaytso_varenoe",
+      "name": "Яйцо вареное",
+      "category": "Блюда Завтрака",
+      "unit": "1 шт.",
+      "price_rub": 24.0
+    },
+    "24": {
+      "yolo_name": "zavtrak_sosiska_iz_indeyki",
+      "name": "Сосиска из индейки",
+      "category": "Блюда Завтрака",
+      "unit": "1 шт.",
+      "price_rub": 32.0
+    },
+    "25": {
+      "yolo_name": "zavtrak_syrnik",
+      "name": "Сырник",
+      "category": "Блюда Завтрака",
+      "unit": "1 шт.",
+      "price_rub": 33.0
+    },
+    "26": {
+      "yolo_name": "zavtrak_omlet",
+      "name": "Омлет",
+      "category": "Блюда Завтрака",
+      "unit": "1 порция",
+      "price_rub": 47.0
+    },
+    "27": {
+      "yolo_name": "zavtrak_kupaty_kurinye",
+      "name": "Купаты куриные",
+      "category": "Блюда Завтрака",
+      "unit": "1 шт.",
+      "price_rub": 95.0
+    },
+    "28": {
+      "yolo_name": "zavtrak_maslo_slivochnoe_82.5_10g",
+      "name": "Масло сливочное 82,5 % 10 г",
+      "category": "Блюда Завтрака",
+      "unit": "1 порция",
+      "price_rub": 15.0
+    },
+    "29": {
+      "yolo_name": "zavtrak_sgushchenka_20g",
+      "name": "Сгущенка 20 г",
+      "category": "Блюда Завтрака",
+      "unit": "1 порция",
+      "price_rub": 15.0
+    },
+    "30": {
+      "yolo_name": "zavtrak_ovsyanaya_kasha_molochnaya",
+      "name": "Овсяная каша молочная",
+      "category": "Блюда Завтрака",
+      "unit": "1 порция",
+      "price_rub": 36.0
+    },
+    "31": {
+      "yolo_name": "pervye_blyuda_gribnoy_krem_sup",
+      "name": "Грибной крем-суп",
+      "category": "Первые блюда",
+      "unit": "1 порция",
+      "price_rub": 73.0
+    },
+    "32": {
+      "yolo_name": "pervye_blyuda_ukha_donskaya",
+      "name": "Уха Донская",
+      "category": "Первые блюда",
+      "unit": "1 порция",
+      "price_rub": 62.0
+    },
+    "33": {
+      "yolo_name": "pervye_blyuda_sup_gulyash_po_vengerski",
+      "name": "Суп-гуляш по-венгерски",
+      "category": "Первые блюда",
+      "unit": "1 порция",
+      "price_rub": 102.0
+    },
+    "34": {
+      "yolo_name": "pervye_blyuda_borshch_s_govyadinoy",
+      "name": "Борщ с говядиной",
+      "category": "Первые блюда",
+      "unit": "1 порция",
+      "price_rub": 64.0
+    },
+    "35": {
+      "yolo_name": "pervye_blyuda_tykvennyy_krem_sup",
+      "name": "Тыквенный крем-суп",
+      "category": "Первые блюда",
+      "unit": "1 порция",
+      "price_rub": 62.0
+    },
+    "36": {
+      "yolo_name": "pervye_blyuda_meksikanskiy_ostryy_sup",
+      "name": "Мексиканский острый суп",
+      "category": "Первые блюда",
+      "unit": "1 порция",
+      "price_rub": 80.0
+    },
+    "37": {
+      "yolo_name": "vtorye_blyuda_kotleta_kurinaya",
+      "name": "Котлета куриная",
+      "category": "Вторые блюда",
+      "unit": "1 порция",
+      "price_rub": 45.0
+    },
+    "38": {
+      "yolo_name": "vtorye_blyuda_kotleta_parovaya_kurinaya",
+      "name": "Котлета Паровая куриная",
+      "category": "Вторые блюда",
+      "unit": "1 порция",
+      "price_rub": 68.0
+    },
+    "39": {
+      "yolo_name": "vtorye_blyuda_kurinaya_grudka_s_pomidorami",
+      "name": "Куриная грудка с помидорами",
+      "category": "Вторые блюда",
+      "unit": "1 порция",
+      "price_rub": 94.0
+    },
+    "40": {
+      "yolo_name": "vtorye_blyuda_bedro_kurinoe_zharenoe",
+      "name": "Бедро куриное жареное",
+      "category": "Вторые блюда",
+      "unit": "1 порция",
+      "price_rub": 109.0
+    },
+    "41": {
+      "yolo_name": "vtorye_blyuda_kurinyy_ruletik_s_tvor_sirom_i_brokkoli",
+      "name": "Куриный  рулетик с твор. сыром и брокколи",
+      "category": "Вторые блюда",
+      "unit": "1 порция",
+      "price_rub": 128.0
+    },
+    "42": {
+      "yolo_name": "vtorye_blyuda_gulyash_iz_indeyki",
+      "name": "Гуляш из индейки",
+      "category": "Вторые блюда",
+      "unit": "1 порция",
+      "price_rub": 94.0
+    },
+    "43": {
+      "yolo_name": "vtorye_blyuda_pechen_po_derevenski",
+      "name": "Печень по-деревенски",
+      "category": "Вторые блюда",
+      "unit": "1 порция",
+      "price_rub": 83.0
+    },
+    "44": {
+      "yolo_name": "vtorye_blyuda_bifshteks_po_tatarski",
+      "name": "Бифштекс по-татарски",
+      "category": "Вторые блюда",
+      "unit": "1 порция",
+      "price_rub": 110.0
+    },
+    "45": {
+      "yolo_name": "vtorye_blyuda_kotleta_iz_beloy_ryby",
+      "name": "Котлета из белой рыбы",
+      "category": "Вторые блюда",
+      "unit": "1 порция",
+      "price_rub": 83.0
+    },
+    "46": {
+      "yolo_name": "vtorye_blyuda_gorbusha_v_kislo_sladkom_souse",
+      "name": "Горбуша в кисло-сладком соусе",
+      "category": "Вторые блюда",
+      "unit": "1 порция",
+      "price_rub": 125.0
+    },
+    "47": {
+      "yolo_name": "vtorye_blyuda_gulyash_iz_pecheni",
+      "name": "Гуляш из печени",
+      "category": "Вторые блюда",
+      "unit": "1 порция",
+      "price_rub": 87.0
+    },
+    "48": {
+      "yolo_name": "vtorye_blyuda_ezhiki_govyazhi",
+      "name": "Ежики говяжьи",
+      "category": "Вторые блюда",
+      "unit": "1 порция",
+      "price_rub": 86.0
+    },
+    "49": {
+      "yolo_name": "samostoyatelnye_blyuda_plov_s_kuritsey",
+      "name": "Плов с курицей",
+      "category": "Самостоятельные блюда",
+      "unit": "1 порция",
+      "price_rub": 137.0
+    },
+    "50": {
+      "yolo_name": "samostoyatelnye_blyuda_kartofel_po_frantsuzski",
+      "name": "Картофель по-Французски",
+      "category": "Самостоятельные блюда",
+      "unit": "1 порция",
+      "price_rub": 149.0
+    },
+    "51": {
+      "yolo_name": "samostoyatelnye_blyuda_golubtsy_s_govyadinoy_i_kuritsey",
+      "name": "Голубцы с говядиной и курицей",
+      "category": "Самостоятельные блюда",
+      "unit": "1 порция",
+      "price_rub": 94.0
+    },
+    "52": {
+      "yolo_name": "vypechka_bulochka",
+      "name": "Булочка",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 14.0
+    },
+    "53": {
+      "yolo_name": "vypechka_hot_dog",
+      "name": "Хот дог",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 46.0
+    },
+    "54": {
+      "yolo_name": "vypechka_bdrog_treugolnik_s_govyadinoy",
+      "name": "Б/дрож.треугольник с говядиной",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 68.0
+    },
+    "55": {
+      "yolo_name": "vypechka_treugolnik_s_govyadinoy",
+      "name": "Треугольник с говядиной",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 66.0
+    },
+    "56": {
+      "yolo_name": "vypechka_eles",
+      "name": "Элеш",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 89.0
+    },
+    "57": {
+      "yolo_name": "vypechka_gubadiya",
+      "name": "Губадия",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 52.0
+    },
+    "58": {
+      "yolo_name": "vypechka_pitstsa_s_kolbaskoy",
+      "name": "Пицца с колбаской",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 68.0
+    },
+    "59": {
+      "yolo_name": "vypechka_lodochka_sytnaya",
+      "name": "Лодочка Сытная",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 117.0
+    },
+    "60": {
+      "yolo_name": "vypechka_vatrushka_s_povidlom",
+      "name": "Ватрушка с повидлом",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 31.0
+    },
+    "61": {
+      "yolo_name": "vypechka_sochnik",
+      "name": "Сочник",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 41.0
+    },
+    "62": {
+      "yolo_name": "vypechka_bulochka_bezdrozhzhevaya",
+      "name": "Булочка бездрожжевая",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 20.0
+    },
+    "63": {
+      "yolo_name": "vypechka_bulochka_iz_zelenoy_grechki",
+      "name": "Булочка из зеленой гречки",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 17.0
+    },
+    "64": {
+      "yolo_name": "vypechka_tvorozhnaya_zapekanka_s_tsedroy_limona",
+      "name": "Творожная запеканка с цедрой лимона",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 56.0
+    },
+    "65": {
+      "yolo_name": "vypechka_pampushka_chesnochnaya",
+      "name": "Пампушка чесночная",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 16.0
+    },
+    "66": {
+      "yolo_name": "vypechka_hleb_1_kus",
+      "name": "Хлеб 1 кус",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 4.0
+    },
+    "67": {
+      "yolo_name": "napitki_ayva_ezhevika_kompot_500",
+      "name": "Айва-ежевика компот 0,5 л",
+      "category": "Напитки",
+      "unit": "500 мл.",
+      "price_rub": 73.0
+    },
+    "68": {
+      "yolo_name": "napitki_ayva_ezhevika_kompot_200",
+      "name": "Айва-ежевика компот 0,2 л",
+      "category": "Напитки",
+      "unit": "200 мл.",
+      "price_rub": 22.0
+    },
+    "69": {
+      "yolo_name": "napitki_suhofrukty_kompot_500",
+      "name": "Сухофрукты компот 0,5",
+      "category": "Напитки",
+      "unit": "500 мл.",
+      "price_rub": 73.0
+    },
+    "70": {
+      "yolo_name": "napitki_suhofrukty_kompot_200",
+      "name": "Сухофрукты компот 0,2",
+      "category": "Напитки",
+      "unit": "200 мл.",
+      "price_rub": 22.0
+    },
+    "71": {
+      "yolo_name": "napitki_shipovnik_bez_sahara_500",
+      "name": "Шиповник без сахара 0,5",
+      "category": "Напитки",
+      "unit": "500 мл.",
+      "price_rub": 73.0
+    },
+    "72": {
+      "yolo_name": "napitki_shipovnik_bez_sahara_200",
+      "name": "Шиповник без сахара 0,2",
+      "category": "Напитки",
+      "unit": "200 мл.",
+      "price_rub": 22.0
+    },
+    "73": {
+      "yolo_name": "napitki_klyukva_myata_med",
+      "name": "Клюква/мята/мед",
+      "category": "Напитки",
+      "unit": "200 мл.",
+      "price_rub": 54.0
+    },
+    "74": {
+      "yolo_name": "napitki_chay_po_tatarski",
+      "name": "Чай по-татарски",
+      "category": "Напитки",
+      "unit": "200 мл.",
+      "price_rub": 54.0
+    },
+    "75": {
+      "yolo_name": "napitki_oblepikha_koritsa_med",
+      "name": "Облепиха/корица/мед",
+      "category": "Напитки",
+      "unit": "1 порция",
+      "price_rub": 54.0
+    },
+    "76": {
+      "yolo_name": "napitki_chay_chern_zel",
+      "name": "Чай черн/зел.",
+      "category": "Напитки",
+      "unit": "200 мл.",
+      "price_rub": 15.0
+    },
+    "77": {
+      "yolo_name": "napitki_kofe",
+      "name": "Кофе",
+      "category": "Напитки",
+      "unit": "200 мл.",
+      "price_rub": 63.0
+    },
+    "78": {
+      "yolo_name": "dobavki_sous_satsebeli",
+      "name": "Соус Сацебели",
+      "category": "Добавки",
+      "unit": "1 порция",
+      "price_rub": 12.0
+    },
+    "79": {
+      "yolo_name": "dobavki_sous_medovo_gorchichnyy",
+      "name": "Соус Горчично-медовый",
+      "category": "Добавки",
+      "unit": "1 порция",
+      "price_rub": 18.0
+    },
+    "80": {
+      "yolo_name": "dobavki_sous_tsesar",
+      "name": "Соус Цезарь",
+      "category": "Добавки",
+      "unit": "1 порция",
+      "price_rub": 18.0
+    },
+    "81": {
+      "yolo_name": "dobavki_podliva",
+      "name": "Подлива",
+      "category": "Добавки",
+      "unit": "1 порция",
+      "price_rub": 9.0
+    },
+    "82": {
+      "yolo_name": "dobavki_luk_marinovannyy",
+      "name": "Лук маринованный",
+      "category": "Добавки",
+      "unit": "1 порция",
+      "price_rub": 11.0
+    },
+    "83": {
+      "yolo_name": "dobavki_grenki",
+      "name": "Гренки",
+      "category": "Добавки",
+      "unit": "1 порция",
+      "price_rub": 7.0
+    },
+    "84": {
+      "yolo_name": "dobavki_zelen_3g",
+      "name": "Зелень 3 г",
+      "category": "Добавки",
+      "unit": "1 порция",
+      "price_rub": 6.0
+    },
+    "85": {
+      "yolo_name": "dobavki_smetana_20g",
+      "name": "Сметана 20 г",
+      "category": "Добавки",
+      "unit": "1 порция",
+      "price_rub": 12.0
+    },
+    "86": {
+      "yolo_name": "konditerskie_izdeliya_vishnya_v_shokolade",
+      "name": "Вишня в шоколаде",
+      "category": "Десерты",
+      "unit": "1 порция",
+      "price_rub": 94.0
+    },
+    "87": {
+      "yolo_name": "konditerskie_izdeliya_napoleon",
+      "name": "Наполеон",
+      "category": "Десерты",
+      "unit": "1 порция",
+      "price_rub": 94.0
+    },
+    "88": {
+      "yolo_name": "konditerskie_izdeliya_muraveynik",
+      "name": "Муравейник",
+      "category": "Десерты",
+      "unit": "1 порция",
+      "price_rub": 73.0
+    },
+    "89": {
+      "yolo_name": "konditerskie_izdeliya_chizkeyk",
+      "name": "Чизкейк",
+      "category": "Десерты",
+      "unit": "1 порция",
+      "price_rub": 149.0
+    },
+    "90": {
+      "yolo_name": "posuda_stakan_bumazniy",
+      "name": "Стакан бумажный",
+      "category": "Посуда",
+      "unit": "1 шт.",
+      "price_rub": 9.0
+    },
+    "91": {
+      "yolo_name": "napitki_dobriy_cola_butilka",
+      "name": "Добрый Cola в бутылке",
+      "category": "Напитки",
+      "unit": "1 шт.",
+      "price_rub": 100.0
+    },
+    "92": {
+      "yolo_name": "napitki_ayran_butilka",
+      "name": "Айран в бутылке",
+      "category": "Напитки",
+      "unit": "1 шт.",
+      "price_rub": 100.0
+    },
+    "93": {
+      "yolo_name": "dobavki_mayonez_v_paketikah",
+      "name": "Майонез в пакетиках",
+      "category": "Добавки",
+      "unit": "1 шт.",
+      "price_rub": 5.0
+    },
+    "94": {
+      "yolo_name": "dobavki_slivki_portsionye_v_kapsulah",
+      "name": "Сливки порционные в капсулах",
+      "category": "Добавки",
+      "unit": "1 шт.",
+      "price_rub": 10.0
+    },
+    "95": {
+      "yolo_name": "dobavki_limon",
+      "name": "Лимон",
+      "category": "Добавки",
+      "unit": "1 порция",
+      "price_rub": 8.0
+    },
+    "96": {
+      "yolo_name": "empty_bbox",
+      "name": "Ведро 1 л",
+      "category": "Упаковка",
+      "unit": "1 шт.",
+      "price_rub": 20.0
+    },
+    "97": {
+      "yolo_name": "neponyatnoe_bludo",
+      "name": "neponyatnoe_bludo",
+      "category": "Другое",
+      "unit": "1 шт",
+      "price_rub": 0.0
+    },
+    "98": {
+      "yolo_name": "napitki_dobriy_fanta_butilka",
+      "name": "Добрый Fanta в бутылке",
+      "category": "Напитки",
+      "unit": "1 шт.",
+      "price_rub": 100.0
+    },
+    "99": {
+      "yolo_name": "dobavki_ketchup_v_paketikah",
+      "name": "Кетчуп в пакетиках",
+      "category": "Добавки",
+      "unit": "1 шт.",
+      "price_rub": 5.0
+    },
+    "100": {
+      "yolo_name": "vypechka_shanga_so_smetanoy",
+      "name": "Шаньга со сметаной",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 55.0
+    },
+    "101": {
+      "yolo_name": "vypechka_koltso_vozdushnoe",
+      "name": "Кольцо воздушное",
+      "category": "Выпечка",
+      "unit": "1 шт.",
+      "price_rub": 34.0
+    },
+    "102": {
+      "yolo_name": "konditerskie_izdeliya_medovoe_pirozhenoe",
+      "name": "Медовое пироженное",
+      "category": "Десерты",
+      "unit": "1 порция",
+      "price_rub": 50.0
+    }
+  },
+  "category_colors": {
+    "Холодные закуски": [
+      0,
+      128,
+      255
+    ],
+    "Блюда завтрака": [
+      128,
+      0,
+      255
+    ],
+    "Первые блюда": [
+      255,
+      0,
+      0
+    ],
+    "Гарниры": [
+      0,
+      200,
+      0
+    ],
+    "Вторые блюда": [
+      255,
+      128,
+      0
+    ],
+    "Самостоятельные блюда": [
+      128,
+      128,
+      0
+    ],
+    "Выпечка": [
+      255,
+      0,
+      128
+    ],
+    "Кондитерские изделия": [
+      200,
+      0,
+      200
+    ],
+    "Напитки": [
+      0,
+      180,
+      180
+    ],
+    "Добавки": [
+      180,
+      100,
+      0
+    ],
+    "Посуда": [
+      80,
+      80,
+      80
+    ],
+    "Упаковка": [
+      120,
+      120,
+      200
+    ],
+    "Другое": [
+      180,
+      180,
+      180
+    ]
+  },
+  "meta": {
+    "num_classes": 103,
+    "category_order": [
+      "Холодные закуски",
+      "Блюда завтрака",
+      "Первые блюда",
+      "Гарниры",
+      "Вторые блюда",
+      "Самостоятельные блюда",
+      "Выпечка",
+      "Кондитерские изделия",
+      "Напитки",
+      "Добавки",
+      "Посуда",
+      "Упаковка",
+      "Другое"
+    ]
+  }
+}
